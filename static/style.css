@@ -1,0 +1,113 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Sora:wght@600;700&display=swap");
+
+:root {
+    --bg: #0f1b2d;
+    --panel: #18283f;
+    --line: #2b405f;
+    --text: #e8eef6;
+    --amber: #f2b705;
+    --red: #d7263d;
+    --teal: #2ec4b6;
+}
+
+/* !important is needed to override Bootstrap's bg-dark and text-light */
+body {
+    background: var(--bg) !important;
+    color: var(--text) !important;
+    font-family: "Inter", sans-serif;
+    min-height: 100vh;
+}
+
+h1, h2, h5, .brand {
+    font-family: "Sora", sans-serif;
+    font-weight: 700;
+}
+
+.topbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 14px 24px;
+    border-bottom: 4px solid var(--amber);
+    background: var(--panel);
+}
+
+.brand {
+    font-size: 1.4rem;
+}
+
+.case {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    background: var(--panel);
+    border: 1px solid var(--line);
+    border-top: 4px solid var(--red);
+    border-radius: 6px;
+    padding: 20px;
+}
+
+.case .btn {
+    margin-top: auto;
+    align-self: flex-start;
+}
+
+.btn-danger {
+    background: var(--red);
+    border-color: var(--red);
+}
+
+a {
+    color: var(--teal);
+}
+
+.form-control:focus, .btn:focus-visible {
+    border-color: var(--amber);
+    box-shadow: 0 0 0 3px rgba(242, 183, 5, 0.4);
+}
+
+.brand { display: flex; align-items: center; gap: 10px; }
+.brand::before {
+    content: "";
+    width: 14px;
+    height: 18px;
+    background: var(--red);
+    border-radius: 2px 8px 2px 2px;
+}
+
+/* Login and register */
+.auth {
+    display: flex;
+    flex-wrap: wrap;
+    width: min(880px, 92vw);
+    margin: 8vh auto;
+    background: var(--panel);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    overflow: hidden;
+}
+.auth-side, .auth-form { flex: 1 1 320px; padding: 40px; }
+.auth-side { background: #0a1322; border-right: 1px solid var(--line); }
+.note {
+    margin-top: 32px;
+    padding: 18px;
+    background: #eef2f6;
+    color: #16202e;
+    border-left: 6px solid var(--red);
+    border-radius: 4px;
+    font-family: "Courier New", monospace;
+    transform: rotate(-2deg);
+}
+.auth-form .form-control { padding: 12px 14px; }
+.auth-form .btn { padding: 12px; }
+
+/* Analyze page */
+.chip {
+    display: inline-block;
+    margin: 0 10px 10px 0;
+    padding: 8px 14px;
+    background: var(--panel);
+    border: 1px solid var(--amber);
+    border-radius: 20px;
+}
+.wide-note { max-width: 720px; transform: none; font-size: 1.1rem; }
